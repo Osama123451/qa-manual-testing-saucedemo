@@ -1,29 +1,44 @@
-# Bug Report Template
+# Real Bug Reports - Found by Manual Testing
 
-Copy this template for each defect found during testing. Keep the title concise, steps reproducible, and expected and actual results distinct. Use severity consistently with the impact definitions below.
+## Bug 1: Product image broken for problem_user
 
-## Bug report
-
-**Title:** [Area] Brief description of the issue
+**Title:** [Products] Sauce Labs Backpack image shows broken image for problem_user
 
 **Steps:**
-1. [Starting state or precondition]
-2. [Action taken]
-3. [Continue until the issue is reproduced]
+1. Login with problem_user / secret_sauce
+2. Go to Products page
+3. Look at Sauce Labs Backpack image
 
-**Expected:** [What should happen]
+**Expected:** All product images should load correctly
+**Actual:** Backpack image is broken / shows wrong image
+**Severity:** Medium
+**Environment:** Mobile - Chrome - Android
 
-**Actual:** [What happened instead]
+---
 
-**Severity:** [Critical / High / Medium / Low]
+## Bug 2: Sorting Z to A is incorrect for problem_user
 
-## Severity guide
+**Title:** [Sorting] Product sorting Z to A does not sort correctly
 
-- **Critical:** Core application is unusable, data integrity is at risk, or there is no reasonable workaround.
-- **High:** A major user journey is blocked or significantly incorrect, with no practical workaround.
-- **Medium:** A feature is impaired, but users can continue with a workaround.
-- **Low:** Minor visual, wording, or usability issue with little impact on task completion.
+**Steps:**
+1. Login with problem_user / secret_sauce
+2. Click Sort dropdown
+3. Select Name (Z to A)
 
-## Mobile testing notes
+**Expected:** Products sorted from Z to A
+**Actual:** Products order is incorrect / not sorted properly
+**Severity:** Low
 
-When reporting a mobile issue, include the device model, operating system, browser/version, viewport orientation, and test date within the steps or reproduction context. Do not include real personal or payment information.
+---
+
+## Bug 3: Cart badge not updating correctly for problem_user
+
+**Title:** [Cart] Cart badge does not update after adding product
+
+**Steps:**
+1. Login with problem_user / secret_sauce
+2. Add Sauce Labs Bike Light to cart
+
+**Expected:** Cart badge shows 1
+**Actual:** Cart badge stays empty / shows wrong number
+**Severity:** Medium
