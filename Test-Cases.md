@@ -29,4 +29,17 @@
 
 ## Execution record
 
-Use a separate run log to record **Pass / Fail / Blocked**, observed result, test date, device/browser details, and evidence for each test. Report failures using the template in [Bug-Reports.md](Bug-Reports.md).
+**Test Run 1**
+- Date: 31 Dec 2026
+- Device: Android Mobile - Chrome
+- Tester: Junior SQA
+- Account used: standard_user / problem_user
+
+**Result:**
+- Total: 20 Test Cases
+- Pass: 18
+- Fail: 2
+- Bugs found: 3
+
+**Bugs:**
+See details in Bug-Reports.md
